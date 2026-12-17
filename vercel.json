@@ -10,6 +10,7 @@
     { "src": "/sala-eventi-a-milano/?", "status": 301, "headers": { "Location": "/feste-ed-eventi" } },
     { "src": "/pizzeria/?", "status": 301, "headers": { "Location": "/pizza" } },
     { "src": "/business-lunch-a-milano/?", "status": 301, "headers": { "Location": "/pranzo" } },
+    { "src": "/menu-del-giorno/?", "status": 301, "headers": { "Location": "/pranzo" } },
     { "src": "/bistro-a-milano/?", "status": 301, "headers": { "Location": "/" } },
     { "src": "/privacy-policy/?", "status": 301, "headers": { "Location": "/privacy" } },
     { "src": "/ponte(\\.html)?", "status": 301, "headers": { "Location": "/" } },
