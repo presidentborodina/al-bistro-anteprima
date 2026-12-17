@@ -39,6 +39,7 @@
       if (consensi[1] && consensi[1].checked) {
         righe.push('', EN ? 'I agree to receive news about evenings and events.' : 'Acconsento a ricevere comunicazioni su serate ed eventi.');
       }
+      if (window.albistroConta) window.albistroConta('Richiesta modulo');
       window.open('https://wa.me/' + NUMERO + '?text=' + encodeURIComponent(righe.join('\n')), '_blank', 'noopener');
     });
     if (tel) tel.addEventListener('input', function () { tel.setCustomValidity(''); });
