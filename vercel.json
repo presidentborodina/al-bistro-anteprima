@@ -15,6 +15,7 @@
     { "src": "/privacy-policy/?", "status": 301, "headers": { "Location": "/privacy" } },
     { "src": "/ponte(\\.html)?", "status": 301, "headers": { "Location": "/" } },
     { "handle": "filesystem" },
-    { "src": "/([^./]+)", "dest": "/$1.html" }
+    { "src": "/([^./]+)", "dest": "/$1.html" },
+    { "src": "/en/([^./]+)", "dest": "/en/$1.html" }
   ]
 }
